@@ -62,3 +62,4 @@ Adopt per-game profiles from day one, before you touch anything global. It takes
 Demul Arcade packages the demul emulator core. Dreamcast, Naomi, Atomiswave and related marks belong to their respective owners. This project is not affiliated with or endorsed by Sega or any hardware manufacturer.
 
 <!-- m:7479e7d2b4 -->
+
